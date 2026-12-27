@@ -36,6 +36,9 @@
 <img width="834" height="284" alt="image" src="https://github.com/user-attachments/assets/17f3def9-50a5-45d7-bb88-bb4416f3fc0b" />
 
 
+Защищаем ветку main от прямых изменений
+
+<img width="1258" height="1263" alt="image" src="https://github.com/user-attachments/assets/c3dfd12c-1473-477e-81d3-5ae90cb19950" />
 
 
 
